@@ -1,0 +1,11 @@
+@charset "UTF-8";
+.lp-footer-credits{display:flex;align-items:center;flex-wrap:wrap;gap:20px}
+.lp-privacy-dialog{box-sizing:border-box;width:min(640px,calc(100vw - 32px));max-width:100%;max-height:calc(100dvh - 32px);overflow:auto;border:1px solid var(--lp-line);border-radius:16px;padding:26px;background:var(--lp-paper);color:var(--lp-ink);box-shadow:0 20px 70px #0004}
+.lp-privacy-dialog:not([open]){display:none}.lp-privacy-dialog::backdrop{background:rgba(10,16,11,.76)}
+.lp-privacy-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--lp-line);padding-bottom:18px}
+.lp-privacy-heading h2{margin:0;font:32px Georgia,serif}.lp-privacy-close{flex-shrink:0;cursor:pointer;border:1px solid var(--lp-line);border-radius:8px;padding:10px 12px;background:#fff;color:var(--lp-ink);font:13px Arial,sans-serif}
+.lp-privacy-content h3{font-size:17px;margin:22px 0 14px}.lp-privacy-content p{font-size:14px;line-height:1.8;margin:0 0 16px}.lp-privacy-content a{color:var(--lp-green);text-decoration:underline;text-underline-offset:3px}
+.lp-privacy-close:focus-visible,.lp-privacy-content a:focus-visible{outline:3px solid var(--lp-green);outline-offset:3px}.lp-privacy-open{overflow:hidden}
+/* Link sem JavaScript revela o mesmo conteúdo na própria página. */
+#privacidade:target>p{display:block!important}#privacidade:target{border-color:var(--lp-green)}
+@media(max-width:540px){.lp-privacy-dialog{padding:20px}.lp-privacy-heading h2{font-size:28px}.lp-footer-credits{gap:18px}.lp-privacy-content p{font-size:13px}}

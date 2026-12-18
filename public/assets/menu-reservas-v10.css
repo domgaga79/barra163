@@ -1,0 +1,8 @@
+@charset "UTF-8";
+#public-requests-nav[hidden],#public-requests-badge[hidden]{display:none!important}
+#public-requests-nav:not([hidden]){display:flex!important;align-items:center;gap:13px;padding:10px 12px!important;min-height:0!important;height:auto!important;font-size:12px!important;line-height:18px!important;white-space:nowrap;border-radius:8px}
+#public-requests-nav>span:first-child{display:inline-flex!important;align-items:center;justify-content:center;width:18px!important;height:18px!important;min-width:18px;max-width:18px;flex:0 0 18px!important;padding:0!important;margin:0!important;line-height:0;background:transparent!important}
+#public-requests-nav>span:first-child svg{display:block;width:18px!important;height:18px!important;max-width:18px!important;max-height:18px!important;fill:none!important;stroke:currentColor!important;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;color:#8f9884;background:transparent!important}
+#public-requests-nav>span:nth-child(2){font-size:12px!important;line-height:18px!important;font-weight:inherit;min-width:0;flex:1 1 auto;white-space:nowrap;padding:0!important;margin:0!important}
+#public-requests-nav .nav-badge{flex:0 0 auto;font-size:9px!important;line-height:14px!important;padding:1px 5px!important;margin-left:auto}
+#public-requests-nav.active>span:first-child svg{color:#555033}

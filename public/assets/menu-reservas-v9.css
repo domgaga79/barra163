@@ -1,0 +1,6 @@
+@charset "UTF-8";
+#public-requests-nav[hidden]{display:none!important}
+#public-requests-nav:not([hidden]){display:flex;align-items:center;gap:13px;padding:12px;min-height:42px}
+#public-requests-nav>span:first-child{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;flex:0 0 18px;padding:0;background:transparent}
+#public-requests-nav>span:first-child svg{display:block;width:18px!important;height:18px!important;max-width:18px;max-height:18px;fill:none!important;stroke:currentColor!important;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;color:#8f9884;background:transparent!important}
+#public-requests-nav.active>span:first-child svg{color:#555033}

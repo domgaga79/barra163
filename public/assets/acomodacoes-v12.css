@@ -1,0 +1,26 @@
+@charset "UTF-8";
+/* Tipografia legível do painel, sem afetar a landing. */
+#app-shell .small,#app-shell small,#app-shell .muted.small,#app-shell .page-heading p,#app-shell .form-note,#modal .form-note{font-size:13px;line-height:1.55}
+#app-shell .btn,#app-shell .btn-small,#app-shell .filter-chip,#modal .btn{font-size:14px;line-height:1.4}
+#app-shell .btn-small{min-height:38px}
+#app-shell nav a,#app-shell .settings-link,#app-shell #public-requests-nav,#app-shell #public-requests-nav>span:not([data-icon]):not(#public-requests-badge){font-size:14px!important;line-height:21px!important}
+#app-shell .metric-top,#app-shell .metric-foot,#app-shell .reception-person p,#app-shell .operation-line,#app-shell .tab,#app-shell .panel-header>span{font-size:12px;line-height:1.5}
+#app-shell .panel-header h2,#app-shell th{font-size:14px}
+#app-shell td{font-size:14px;line-height:1.5}
+#app-shell .field-inline,#modal label,#modal input,#modal select,#modal textarea{font-size:14px;line-height:1.5}
+#modal .eyebrow,#app-shell .eyebrow{font-size:11px}
+.view[data-view="settings"] .room-card{background:#f6f5f1;border-color:#dedfd5}
+.view[data-view="settings"] .room-card-head{background:#fff;padding:18px;align-items:flex-start;gap:12px}
+.view[data-view="settings"] .room-card-head>div{min-width:0}
+.view[data-view="settings"] .room-card-head h3{font-size:18px;line-height:1.35;overflow-wrap:anywhere}
+.view[data-view="settings"] .room-card-head small{display:block;font-size:13px;line-height:1.45;margin-top:5px}
+.room-config-actions{display:flex;flex-wrap:wrap;gap:10px;padding:16px;background:#fff;border-bottom:1px solid #dedfd5}
+#app-shell .room-config-actions .add-room-beds{background:var(--yellow,#edc348);border-color:#d9ae28;color:#302b15;font-weight:600}
+.view[data-view="settings"] .unit-card{background:#fff;border:1px solid #dadcd0!important;border-left:4px solid #edc348!important;border-radius:11px;margin:14px 16px;padding:16px;box-shadow:0 2px 6px #20251c08}
+.view[data-view="settings"] .unit-card-top{gap:12px;margin-bottom:12px;flex-wrap:wrap}
+.view[data-view="settings"] .unit-card-top>strong{font-size:16px;font-weight:650;color:#292e23}
+.view[data-view="settings"] .unit-card .pill{font-size:12px}
+.view[data-view="settings"] .unit-info{font-size:13px;gap:12px;flex-wrap:wrap;margin:0}
+.view[data-view="settings"] .unit-info strong{font-size:15px;color:#444c36}
+.view[data-view="settings"] .unit-card>.edit-unit{display:flex;align-items:center;justify-content:center;text-align:center;gap:8px;width:100%;margin:16px auto 0!important;font-size:14px;min-height:40px;white-space:normal}
+@media(max-width:600px){.room-config-actions{flex-direction:column}.room-config-actions>.btn{justify-content:center;width:100%}.view[data-view="settings"] .unit-card{margin:12px;padding:15px}}

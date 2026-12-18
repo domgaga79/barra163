@@ -1,0 +1,49 @@
+# Barra 163 v1.1.1: acesso pela raiz, inclusive quando o cPanel aponta para o projeto.
+Options -Indexes
+DirectoryIndex index.php
+ErrorDocument 403 default
+
+<IfModule !mod_rewrite.c>
+  Require all denied
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  Require all granted
+  RewriteEngine On
+
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:[0-9]+)?$ [NC]
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,END]
+
+  RewriteRule (^|/)\. - [F,END]
+  RewriteRule ^(?:app|bin|config|database|docs|storage|tests|vendor)(?:/|$) - [F,END,NC]
+
+  # THE_REQUEST diferencia um favorito antigo de uma reescrita interna.
+  RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+  RewriteCond %{THE_REQUEST} \s/+public(?:/index\.php)?/?(?:[?\s]) [NC]
+  RewriteRule ^public(?:/index\.php)?/?$ / [R=302,END]
+
+  # Acesso quando a raiz do domínio já é a pasta public.
+  RewriteRule ^public/?$ - [END]
+  RewriteRule ^public/(?:index|api|install|export|print|landing-page|public-booking)\.php$ - [END]
+  RewriteRule ^public/public/index\.php$ - [END]
+  RewriteRule ^public/assets/.+\.(?:css|js|svg|png|jpe?g|webp|gif|ico|woff2?|ttf)$ - [END,NC]
+
+  # Encaminhamento interno: public não aparece no endereço.
+  RewriteRule ^$ public/index.php [END]
+  RewriteRule ^((?:index|api|install|export|print|landing-page|public-booking)\.php)$ public/$1 [END]
+  RewriteRule ^assets/(.+\.(?:css|js|svg|png|jpe?g|webp|gif|ico|woff2?|ttf))$ public/assets/$1 [END,NC]
+
+  RewriteRule ^ - [F,END]
+</IfModule>
+
+<FilesMatch "(^\.|\.(sql|md|log|ini|bak|zip|env)$)">
+  Require all denied
+</FilesMatch>
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php84” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php84___lsphp .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit

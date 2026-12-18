@@ -1,0 +1,6 @@
+@charset "UTF-8";
+/* A marca original é exibida inteira, com corte apenas nas margens amarelas. */
+.lp-header .lp-brand.lp-brand-official{display:block;width:185px;aspect-ratio:5/2;overflow:hidden;border-radius:4px;flex-shrink:1}
+.lp-header .lp-brand.lp-brand-official>img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;max-width:none}
+@media(max-width:760px){.lp-header .lp-brand.lp-brand-official{width:155px}}
+@media(max-height:500px) and (min-width:761px){.lp-header .lp-brand.lp-brand-official{width:155px}}

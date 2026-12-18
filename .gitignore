@@ -1,0 +1,14 @@
+/config/config.php
+.env
+.env.*
+*.log
+error_log
+*.sql
+!/database/schema.sql
+!/database/public-booking.sql
+storage/
+uploads/
+backups/
+vendor/
+/bin/cadastrar-camas-v10.php
+/tests/integration.php

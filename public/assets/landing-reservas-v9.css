@@ -1,0 +1,5 @@
+@charset "UTF-8";
+.lp-unavailable{border:2px solid #b45b31;background:#fff0e8;border-radius:12px;padding:18px;color:#742f15!important;margin:14px 0!important;font-size:13px!important;line-height:1.65!important}
+.lp-unavailable>strong{display:block;font-size:16px;line-height:1.4;margin-bottom:10px}.lp-unavailable>p{margin:8px 0;font-size:12px}
+.lp-change-dates{border:1px solid #ad5832;border-radius:8px;padding:11px 14px;background:#fff;color:#742f15;cursor:pointer;font-weight:600;margin-top:6px}
+.lp-unavailable:focus-visible{outline:3px solid #b45b31;outline-offset:3px}.lp-required{font-size:10px;font-weight:600;color:#87591a;margin-left:5px}.lp-contact-required{font-size:12px;line-height:1.7;color:var(--lp-muted);margin:18px 0 0}

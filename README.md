@@ -1,0 +1,70 @@
+# Hostel Barra 163 — gestão v1.1.0
+
+Sistema de controle em PHP, MySQL e jQuery, preparado para a hospedagem Linux/cPanel da Softhost. O painel carrega dados via AJAX: menus, formulários e mudanças de status não recarregam o documento.
+
+Endereço escolhido: **https://barra163.bacuridigital.com**. O endereço é configurável; entregar este pacote não cria o subdomínio nem publica o sistema.
+
+## Comece aqui
+
+1. Leia **INSTALAR.md**.
+2. Crie um banco exclusivo no cPanel.
+3. Preencha `config/config.php` usando `config/config.example.php`.
+4. Configure a raiz pública e abra `/install.php` com sua chave de instalação.
+5. Entre com o acesso que você criou e cadastre os quartos e camas reais.
+
+Nenhuma senha de produção vem predefinida. A instalação não insere nomes, tarifas ou capacidade fictícia na operação.
+
+## Funcionalidades entregues
+
+| Área | Disponível nesta versão |
+| --- | --- |
+| Painel | Ocupação física atual, chegadas, saídas em atraso, recebimentos do dia, previsão de 7 dias, limpeza e saldo a receber |
+| Inventário | Dormitórios mistos/femininos/masculinos vendidos por cama; quartos privativos vendidos inteiros; capacidade e diária padrão |
+| Reservas | Criação, edição, prorrogação, transferência de acomodação, origem manual, grupos, desconto, observações e mapa de 14 dias |
+| Disponibilidade | Verificação no servidor, bloqueios por período e recusa de reservas simultâneas para a mesma unidade |
+| Hóspedes | Cadastro, documento, nascimento, nacionalidade, contato, observações, busca e paginação |
+| Estadia | Confirmação, check-in, checkout, cancelamento, não comparecimento e vínculo de acompanhantes |
+| Conta | Diárias, consumos, pagamentos parciais, devoluções e prevenção de pagamento duplicado |
+| Limpeza | Filas “a limpar”, “em limpeza” e “pronta”; observações por unidade; checkout cria pendência automaticamente |
+| Caixa | Recebimentos registrados, devoluções, despesas pagas e saldo do período |
+| Comunicação | Abre WhatsApp com os dados da reserva; a recepção revisa e envia a mensagem |
+| Documentos | Ficha e conta para imprimir ou salvar como PDF pelo navegador |
+| Relatórios | Ocupação reservada por noite, diária média prevista, origem das reservas, caixa e CSV |
+| Equipe | Administração, recepção e limpeza; troca obrigatória de senha provisória; recuperação por administrador/CLI |
+| Acesso | Sair visível no topo e no menu, encerramento da sessão e retorno ao login sem recarregar |
+| Controle | Histórico de ações, proteção CSRF, sessão privada, consultas preparadas e controle de edição concorrente |
+| Visual | Layout compacto na altura da janela, rolagem interna nas listas, detalhes expansíveis no celular, responsivo, transições, animação de indicadores, ícones locais e OG PNG 1200 × 630 |
+| Operação | Instalador web/CLI, preparação e atualização de raiz pública sem `/public` na URL, backup dos arquivos públicos e backup consistente por CLI para agendar no cron |
+
+## Limites desta versão
+
+- Booking.com, Hostelworld e Airbnb são **origens registradas manualmente**. A sincronização de tarifas, disponibilidade e reservas exige integração oficial ou um channel manager contratado.
+- Pix, cartão e transferência são **registros feitos pela recepção**. Não há gateway, cobrança, confirmação bancária ou conciliação automática.
+- O WhatsApp abre uma conversa preparada. Não há envio automático, fila de mensagens ou integração com a API do WhatsApp.
+- Não há motor público de reservas, pré-check-in público, documentos fiscais, ligação com plataformas oficiais de registro de hóspedes, cobrança de multa automática ou contas a pagar futuras.
+- A ficha impressa é um documento interno. Ela não substitui formulários ou obrigações oficiais do estabelecimento.
+- A recuperação de senha acontece pela administração ou pelo script privado. Recuperação pública por e-mail depende da próxima etapa com SMTP configurado.
+- Reservas pendentes seguram a disponibilidade até confirmação ou cancelamento manual. Tarifas sazonais são informadas na própria reserva; não existe calendário automático de regras de preço.
+- O tipo “feminino/masculino” identifica o dormitório. A distribuição de hóspedes entre camas e a conferência dessas regras são feitas pela recepção; não há atribuição individual de pessoa por cama no grupo.
+- A ocupação histórica utiliza a capacidade atualmente ativa. Fechamentos históricos com inventário variável demandam histórico diário de inventário numa próxima versão.
+
+As extensões acima estão detalhadas em `docs/ARQUITETURA-E-PROXIMAS-ETAPAS.md`.
+
+## Marca e fontes
+
+A identificação visual foi reproduzida em vetor a partir da placa da fachada encontrada na pesquisa. Não foi encontrado um arquivo oficial independente de logotipo. O PNG da fachada tem sua origem registrada em `docs/PESQUISA-E-MARCA.md`.
+
+## Arquivos principais
+
+| Pasta | Finalidade |
+| --- | --- |
+| `app/` | Autenticação, validação, regras do hostel, banco e instalação |
+| `config/` | Configuração privada; somente o exemplo acompanha o pacote |
+| `database/` | Esquema inicial MySQL/InnoDB |
+| `public/` | Entradas PHP e recursos que o navegador pode acessar |
+| `bin/` | Instalação, backup, recuperação, publicação de arquivos e demonstração |
+| `storage/` | Sessões, logs e backups privados |
+| `docs/` | Guia de operação, pesquisa, arquitetura e validação |
+| `tests/` | Testes de regras de negócio e concorrência em banco descartável |
+
+Requisitos e procedimento detalhado: **INSTALAR.md**.

@@ -1,0 +1,19 @@
+@charset "UTF-8";
+#add-beds-form .form-grid{align-items:end}
+#add-beds-form .form-grid>label{line-height:1.5}
+#app-shell .audit-line{font-size:14px;line-height:1.55;padding:14px 16px;align-items:flex-start;gap:18px}
+#app-shell .audit-line strong{font-size:14px;font-weight:600;overflow-wrap:anywhere}
+#app-shell .audit-line small{font-size:13px;line-height:1.5;color:#65705b;overflow-wrap:anywhere}
+#app-shell .audit-line>div{min-width:0;flex:1}
+#app-shell .audit-line>small{flex:0 0 auto}
+#app-shell #dashboard-upcoming .panel-header h2{font-size:14px;line-height:1.4}
+#app-shell #dashboard-upcoming th{font-size:12px;line-height:1.4;letter-spacing:.2px;white-space:normal}
+#app-shell #dashboard-upcoming .cell-person strong{font-size:13px;line-height:1.4}
+#app-shell #dashboard-upcoming .cell-person small{font-size:12px}
+.calendar-toolbar{gap:12px;flex-wrap:wrap}
+.calendar-toolbar .field-inline{gap:8px;flex-wrap:wrap}
+.calendar-toolbar select,.calendar-toolbar input{font-size:14px;min-height:38px;border:1px solid var(--line);border-radius:7px;background:#fff;padding:7px 10px;color:var(--ink);max-width:100%}
+.calendar-toolbar #calendar-month{width:190px;max-width:100%}
+.calendar-period{white-space:normal;text-transform:none}
+.calendar-month-view{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}
+@media(max-width:600px){.calendar-heading{flex-wrap:wrap}.calendar-heading>div{min-width:0;flex:1 1 220px}#app-shell .audit-line{flex-direction:column;gap:5px}.calendar-toolbar .toolbar-spacer{display:none}.calendar-period{flex-basis:100%}.calendar-toolbar .field-inline{font-size:13px}}

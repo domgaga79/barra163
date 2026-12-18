@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-labelledby="b163-route-title b163-route-desc">
+  <title id="b163-route-title">Do Hostel Barra 163 à Praia do Porto da Barra</title>
+  <desc id="b163-route-desc">Ilustração sem escala: fachada amarela do hostel, caminho pontilhado a pé e praia. Referência aproximada de três minutos de caminhada; consulte o mapa para a rota atual.</desc>
+  <defs><pattern id="b163-waves" width="66" height="42" patternUnits="userSpaceOnUse"><path d="M4 21q12-10 24 0t24 0" fill="none" stroke="#f5faf6" stroke-width="2" opacity=".55"/></pattern></defs>
+  <rect width="640" height="420" rx="22" fill="#e9ede1"/>
+  <path d="M506 0c-26 62 28 90 1 140s-24 76-5 116-15 92-31 164h169V0Z" fill="#efd893"/>
+  <path d="M544 0c-29 70 25 86 2 140s-27 77-6 118-14 86-31 162h131V0Z" fill="#8cb8ae"/>
+  <path d="M544 0c-29 70 25 86 2 140s-27 77-6 118-14 86-31 162h131V0Z" fill="url(#b163-waves)"/>
+  <text x="34" y="42" fill="#53694e" font-family="Arial,sans-serif" font-weight="700" font-size="12" letter-spacing="2">DA PORTA AO MAR</text>
+  <circle cx="592" cy="58" r="20" fill="#e9bd36"/>
+  <g stroke="#e9bd36" stroke-width="3" stroke-linecap="round"><path d="M592 27v-7m0 69v7m31-38h7m-76 0h-7m67-22 5-5m-54 54-5 5m54-5 5 5m-54-54-5-5"/></g>
+  <path d="M27 294h174v28H27Z" fill="#d9ddcf"/>
+  <rect x="55" y="114" width="125" height="181" rx="7" fill="#e9bd36"/>
+  <path d="M55 159a62.5 62.5 0 0 1 125 0v136H55Z" fill="#d59a16"/>
+  <rect x="71" y="128" width="30" height="37" rx="2" fill="#31382b"/><rect x="135" y="128" width="30" height="37" rx="2" fill="#31382b"/>
+  <circle cx="118" cy="147" r="7" fill="#f5db84"/>
+  <rect x="67" y="183" width="100" height="25" rx="3" fill="#292e24"/>
+  <text x="117" y="199" fill="#f2cb4a" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" font-weight="700">HOSTEL BARRA 163</text>
+  <rect x="76" y="221" width="32" height="74" fill="#31382b"/><rect x="121" y="221" width="42" height="50" fill="#31382b"/>
+  <path d="M69 295h46m-49 7h52m-55 7h58" stroke="#53634b" stroke-width="4"/>
+  <text x="117" y="351" fill="#303b2a" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700">Você está aqui</text>
+  <text x="117" y="371" fill="#697260" text-anchor="middle" font-family="Arial,sans-serif" font-size="11">Rua Barão de Itapoan, 163</text>
+  <path d="M195 290c58 0 52-85 122-85s69 80 146 80" fill="none" stroke="#faf8ed" stroke-width="13" stroke-linecap="round"/>
+  <path class="lp-route-path" d="M195 290c58 0 52-85 122-85s69 80 146 80" fill="none" stroke="#53694e" stroke-width="3" stroke-dasharray="7 9" stroke-linecap="round"/>
+  <g class="lp-route-walker" transform="translate(317 205)"><circle r="22" fill="#faf8ed" stroke="#d4dacb"/><circle cy="-8" r="3.5" fill="#53694e"/><path d="m-3-1 7 5 5-1m-11-4-4 8m7-5-2 8-6 7m7-10 7 10" fill="none" stroke="#53694e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <rect x="235" y="114" width="160" height="47" rx="12" fill="#faf8ed"/>
+  <text x="315" y="133" text-anchor="middle" fill="#53694e" font-family="Arial,sans-serif" font-weight="700" font-size="14">≈ 3 MIN A PÉ</text>
+  <text x="315" y="149" text-anchor="middle" fill="#7b8272" font-family="Arial,sans-serif" font-size="10">UM PASSEIO ATÉ A PRAIA</text>
+  <circle cx="472" cy="285" r="10" fill="#53694e" stroke="#faf8ed" stroke-width="4"/>
+  <g transform="translate(489 205)"><path d="M-27 0a27 27 0 0 1 54 0Z" fill="#faf8ed"/><path d="M-8 0a29 29 0 0 1 8-27A29 29 0 0 1 8 0" fill="#d8764d"/><path d="M0 0v36" stroke="#53694e" stroke-width="3"/><path d="M-21 37h38" stroke="#e5c77b" stroke-width="5" stroke-linecap="round"/></g>
+  <text x="413" y="351" fill="#303b2a" font-family="Arial,sans-serif" font-size="14" font-weight="700">Porto da Barra</text>
+  <text x="413" y="371" fill="#697260" font-family="Arial,sans-serif" font-size="11">Areia, mar e novas histórias</text>
+  <g fill="#8f9e7e"><ellipse cx="37" cy="91" rx="11" ry="21" transform="rotate(-28 37 91)"/><ellipse cx="48" cy="85" rx="10" ry="23" transform="rotate(24 48 85)"/></g>
+</svg>
