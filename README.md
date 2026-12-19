@@ -1,5 +1,8 @@
 # Hostel Barra 163 — gestão v1.1.0
 
+[![PHP - sintaxe](https://github.com/domgaga79/barra163/actions/workflows/php-lint.yml/badge.svg)](https://github.com/domgaga79/barra163/actions/workflows/php-lint.yml)
+
+
 > **Escopo do GitHub:** importação parcial. As instruções históricas de instalação precisam ser conferidas com os arquivos publicados. Consulte [MIGRACAO.md](MIGRACAO.md) antes de instalar; há dois arquivos em revisão e os dados iniciais ainda precisam ser validados.
 
 [Catálogo de sistemas Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas)
@@ -72,3 +75,7 @@ A identificação visual foi reproduzida em vetor a partir da placa da fachada e
 | `tests/` | Testes de regras de negócio e concorrência em banco descartável |
 
 Requisitos e procedimento detalhado: **INSTALAR.md**.
+
+## Validação automatizada
+
+O workflow [PHP lint](.github/workflows/php-lint.yml) verifica a sintaxe dos arquivos PHP versionados com PHP 8.4. Não executa o sistema, não acessa bancos e não faz deploy. A validação funcional e a compatibilidade com o ambiente de hospedagem são etapas separadas.
