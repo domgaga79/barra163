@@ -1,5 +1,9 @@
 # Hostel Barra 163 — gestão v1.1.0
 
+> **Escopo do GitHub:** importação parcial. As instruções históricas de instalação precisam ser conferidas com os arquivos publicados. Consulte [MIGRACAO.md](MIGRACAO.md) antes de instalar; há dois arquivos em revisão e os dados iniciais ainda precisam ser validados.
+
+[Catálogo de sistemas Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas)
+
 Sistema de controle em PHP, MySQL e jQuery, preparado para a hospedagem Linux/cPanel da Softhost. O painel carrega dados via AJAX: menus, formulários e mudanças de status não recarregam o documento.
 
 Endereço escolhido: **https://barra163.bacuridigital.com**. O endereço é configurável; entregar este pacote não cria o subdomínio nem publica o sistema.
