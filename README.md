@@ -11,6 +11,28 @@ Sistema de controle em PHP, MySQL e jQuery, preparado para a hospedagem Linux/cP
 
 Endereço escolhido: **https://barra163.bacuridigital.com**. O endereço é configurável; entregar este pacote não cria o subdomínio nem publica o sistema.
 
+## Telas do sistema
+
+Capturas da versão 1.1.0 em homologação local (08/10/2026), com dados fictícios. Não representam o banco de produção. Consulte a [validação histórica](docs/VALIDACAO.md).
+
+### Painel e reservas
+
+| Painel de ocupação | Mapa de reservas |
+|---|---|
+| ![Painel de ocupação](docs/previas/02-painel-desktop.png) | ![Mapa de reservas](docs/previas/03-mapa-desktop.png) |
+
+### Operação e financeiro
+
+| Nova reserva | Gestão de limpeza |
+|---|---|
+| ![Nova reserva](docs/previas/04-reserva-desktop.png) | ![Gestão de limpeza](docs/previas/07-limpeza-desktop.png) |
+
+| Financeiro | Painel responsivo |
+|---|---|
+| ![Financeiro](docs/previas/08-financeiro-desktop.png) | <img src="docs/previas/11-painel-mobile.png" width="220" alt="Painel em dispositivo móvel"> |
+
+[Ver demais capturas](docs/previas/).
+
 ## Comece aqui
 
 1. Leia **INSTALAR.md**.
